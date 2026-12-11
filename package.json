@@ -1,0 +1,69 @@
+{
+  "name": "@gorth/hospitality-group-management",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "packageManager": "bun@1.4.5",
+  "scripts": {
+    "prettier": "prettier . --write",
+    "dev": "next dev --port 3037",
+    "build": "next build",
+    "start": "next start --port 3037",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "db:generate": "drizzle-kit generate",
+    "db:push": "drizzle-kit push",
+    "db:migrate": "bun scripts/migrate-domain.mjs",
+    "db:studio": "drizzle-kit studio",
+    "db:migrate-auth": "bun scripts/migrate-domain.mjs",
+    "db:migrate-domain": "bun scripts/migrate-domain.mjs",
+    "test:cloud": "bun scripts/test-cloud.mjs"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.6.0",
+    "@gorth-com/primitive": "^0.0.0-beta.3",
+    "@gorth-com/principle": "0.0.0-beta.3",
+    "@gorth-com/structure": "0.0.0-beta.3",
+    "@hono/vercel": "^1.0.1",
+    "@stripe/react-stripe-js": "^8.0.0",
+    "@stripe/stripe-js": "^10.5.0",
+    "@vercel/otel": "^2.3.0",
+    "better-auth": "^1.7.30",
+    "drizzle-orm": "1.0.0-rc.4",
+    "hono": "^5.0.1",
+    "next": "16.5.1",
+    "next-themes": "^0.4.6",
+    "postgres": "^4.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@next/env": "16.5.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "drizzle-kit": "1.0.0-rc.4",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "16.5.1",
+    "oxlint": "^1.97.0",
+    "postcss": "^8.5.34",
+    "prettier": "^3.10.2",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "bun": {
+    "onlyBuiltDependencies": [
+      "@gorth-com/primitive",
+      "@gorth-com/principle",
+      "@gorth-com/structure",
+      "esbuild",
+      "sharp",
+      "unrs-resolver"
+    ]
+  }
+}
